@@ -10,6 +10,7 @@
 | [0040-combination-sum-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0040-combination-sum-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0216-combination-sum-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0216-combination-sum-iii/) | Medium |
+| [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -32,4 +33,17 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
+| [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
