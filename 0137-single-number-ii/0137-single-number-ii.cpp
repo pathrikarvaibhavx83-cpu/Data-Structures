@@ -1,18 +1,11 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        unordered_map<int, int> mp;
-
+        int ones = 0, twos = 0;
         for (int x : nums) {
-            mp[x]++;
+            ones = (ones ^ x) & ~twos;
+            twos = (twos ^ x) & ~ones;
         }
-
-        for (auto pair : mp) {
-            if (pair.second == 1) {
-                return pair.first;
-            }
-        }
-
-        return -1; 
+        return ones;
     }
 };
