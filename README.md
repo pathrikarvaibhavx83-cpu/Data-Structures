@@ -9,6 +9,7 @@
 | [0039-combination-sum](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0040-combination-sum-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
+| [0137-single-number-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 ## Backtracking
@@ -46,4 +47,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0137-single-number-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
 <!---LeetCode Topics End-->
