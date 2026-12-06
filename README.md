@@ -13,6 +13,7 @@
 | [0137-single-number-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
+| [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -31,6 +32,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
+| [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
