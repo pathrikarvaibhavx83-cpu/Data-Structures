@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0014-longest-common-prefix](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0014-longest-common-prefix/) | Easy |
 | [0039-combination-sum](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0040-combination-sum-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
@@ -64,10 +65,15 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0125-valid-palindrome/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0680-valid-palindrome-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
