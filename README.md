@@ -73,6 +73,7 @@
 | [0125-valid-palindrome](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0125-valid-palindrome/) | Easy |
 | [0383-ransom-note](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0415-add-strings](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0415-add-strings/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -86,4 +87,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0415-add-strings](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0415-add-strings/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0415-add-strings](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0415-add-strings/) | Easy |
 <!---LeetCode Topics End-->
