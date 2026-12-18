@@ -37,6 +37,7 @@
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0344-reverse-string/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Sorting
@@ -81,6 +82,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0125-valid-palindrome/) | Easy |
+| [0344-reverse-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0415-add-strings](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0415-add-strings/) | Easy |
