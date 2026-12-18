@@ -54,6 +54,7 @@
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0383-ransom-note](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0438-find-all-anagrams-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +84,7 @@
 | [0383-ransom-note](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0415-add-strings](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0415-add-strings/) | Easy |
+| [0438-find-all-anagrams-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Greedy
@@ -125,4 +127,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 <!---LeetCode Topics End-->
