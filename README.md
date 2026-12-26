@@ -16,6 +16,7 @@
 | [0216-combination-sum-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +31,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,6 +49,7 @@
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,4 +135,24 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
+## Radix Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 <!---LeetCode Topics End-->
