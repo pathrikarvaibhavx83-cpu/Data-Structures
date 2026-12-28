@@ -16,6 +16,7 @@
 | [0216-combination-sum-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
+| [0704-binary-search](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0704-binary-search/) | Easy |
 | [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -27,6 +28,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0704-binary-search](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0704-binary-search/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
