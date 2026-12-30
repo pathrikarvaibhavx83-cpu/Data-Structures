@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0014-longest-common-prefix/) | Easy |
+| [0035-search-insert-position](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0035-search-insert-position/) | Easy |
 | [0039-combination-sum](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0040-combination-sum-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
@@ -28,6 +29,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0035-search-insert-position](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0704-binary-search/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
