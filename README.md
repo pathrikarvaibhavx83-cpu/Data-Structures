@@ -19,6 +19,7 @@
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
 | [0704-binary-search](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0704-binary-search/) | Easy |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -33,6 +34,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0704-binary-search/) | Easy |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
