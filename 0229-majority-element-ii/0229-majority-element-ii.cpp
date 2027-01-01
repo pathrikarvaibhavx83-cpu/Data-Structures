@@ -1,14 +1,13 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
-        unordered_map<int ,int> mp;
-        vector<int> ans;
-        int n = nums.size();
-        for(int x:nums){
-            mp[x]++;
+        vector<int> ans ;
+        map<int, int> mpp;
+        for (int i = 0 ; i < nums.size();i++){
+            mpp[nums[i]]++;
         }
-        for(auto it : mp){
-            if(it.second > n/3){
+        for(auto it : mpp){
+            if(it.second > (nums.size()/3)){
                 ans.push_back(it.first);
             }
         }
