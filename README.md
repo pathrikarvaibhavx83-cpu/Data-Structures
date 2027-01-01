@@ -15,6 +15,7 @@
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0137-single-number-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
+| [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0216-combination-sum-iii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0283-move-zeroes/) | Easy |
@@ -39,6 +40,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -56,6 +58,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
+| [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
 ## Hash Table
@@ -64,6 +67,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0383-ransom-note](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -71,12 +75,14 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 | [0383-ransom-note](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
