@@ -12,6 +12,7 @@
 | [0039-combination-sum](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0040-combination-sum-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
+| [0075-sort-colors](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0137-single-number-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
@@ -46,6 +47,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0075-sort-colors](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -57,6 +59,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
+| [0075-sort-colors](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
@@ -169,4 +172,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0912-sort-an-array/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/pathrikarvaibhavx83-cpu/Data-Structures/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
